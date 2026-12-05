@@ -7,11 +7,11 @@ index.html          page structure
 css/style.css       all styles
 js/projects.js      project data (edit this to add or change a project)
 js/main.js          animations, the project slider and the case study view
-images/<slug>/      cover.jpg, hero.jpg, 1.jpg, 2.jpg ... for each project
+images/<slug>/      optimized WebP images: cover.webp, hero.webp, 1.webp, 2.webp ...
 audio/              menu-bubble-pop.mp3, project-view-kick.mp3, intro-hip-hop.mp3
 ```
 
 ## Add a project
 1. Add an entry to `js/projects.js` (copy an existing one).
-2. Create `images/<slug>/` and add `cover.jpg` (4:3), `hero.jpg` (16:9) and one numbered image per entry in `shots` (16:10).
+2. Create `images/<slug>/` and add `cover.webp` (4:3), `hero.webp` (16:9) and one numbered WebP image per entry in `shots` (16:10).
 3. A missing image falls back to a line pattern, so nothing breaks.
